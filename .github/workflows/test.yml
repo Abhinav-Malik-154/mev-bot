@@ -78,11 +78,11 @@ jobs:
           FLASHBOTS_RELAY_URL: https://relay-sepolia.flashbots.net
           EXECUTOR_PRIVATE_KEY: "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80"
           EXECUTOR_CONTRACT_ADDRESS: "0x0000000000000000000000000000000000000000"
-          CHAIN_ID: 11155111
+          CHAIN_ID: "11155111"
           LOG_LEVEL: error
           DB_PATH: ./data/ci-test.db
-          MIN_PROFIT_WEI: 1000000000000000
-          MAX_GAS_PRICE_GWEI: 50
+          MIN_PROFIT_WEI: "1000000000000000"
+          MAX_GAS_PRICE_GWEI: "50"
         run: pnpm test
 
       # ── Solidity ───────────────────────────────────────────────────────────
